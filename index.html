@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooth Real Estate Company | Doha, Qatar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+
+        :root {
+            --gold: #C5A059;
+            --dark: #1A1A1A;
+            --slate: #2D3436;
+        }
+
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .gold-button {
+            background-color: var(--gold);
+            transition: all 0.3s ease;
+        }
+        
+        .gold-button:hover {
+            background-color: #b08d4a;
+            transform: translateY(-2px);
+        }
+
+        .property-card:hover .property-img {
+            transform: scale(1.05);
+        }
+
+        .property-img {
+            transition: transform 0.5s ease;
+        }
+
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 sticky-nav shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold tracking-tighter text-gray-800">
+                        SMOOTH<span class="text-[#C5A059]">REALESTATE</span>
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                    <a href="#home" class="hover:text-[#C5A059]">Home</a>
+                    <a href="#properties" class="hover:text-[#C5A059]">Properties</a>
+                    <a href="#about" class="hover:text-[#C5A059]">About</a>
+                    <a href="#contact" class="hover:text-[#C5A059]">Enquiry</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="tel:+97444311979" class="hidden sm:block text-sm font-semibold bg-gray-100 px-4 py-2 rounded-full hover:bg-gray-200">
+                        <i class="fas fa-phone mr-2 text-[#C5A059]"></i>4431 1979
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-[90vh] flex items-center justify-center text-white hero-gradient">
+        <div class="text-center px-4 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl mb-6 leading-tight">Your Gateway to <br><span class="italic">Exceptional Living</span> in Doha</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 font-light tracking-wide uppercase">Luxury Apartments, Villas & Professional Bed Spaces</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#properties" class="gold-button px-8 py-4 rounded-sm font-bold uppercase text-sm tracking-widest">View Listings</a>
+                <a href="#contact" class="bg-white text-black px-8 py-4 rounded-sm font-bold uppercase text-sm tracking-widest hover:bg-gray-200 transition">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search/Stats Strip -->
+    <div class="bg-white shadow-lg mx-auto max-w-6xl -mt-12 relative z-10 p-8 grid grid-cols-2 md:grid-cols-4 gap-8 rounded-sm">
+        <div class="text-center border-r border-gray-100">
+            <div class="text-3xl font-bold text-[#C5A059]">500+</div>
+            <div class="text-xs text-gray-500 uppercase font-semibold">Properties Listed</div>
+        </div>
+        <div class="text-center md:border-r border-gray-100">
+            <div class="text-3xl font-bold text-[#C5A059]">20+</div>
+            <div class="text-xs text-gray-500 uppercase font-semibold">Years Experience</div>
+        </div>
+        <div class="text-center border-r border-gray-100">
+            <div class="text-3xl font-bold text-[#C5A059]">10k+</div>
+            <div class="text-xs text-gray-500 uppercase font-semibold">Happy Clients</div>
+        </div>
+        <div class="text-center">
+            <div class="text-3xl font-bold text-[#C5A059]">100%</div>
+            <div class="text-xs text-gray-500 uppercase font-semibold">Trust & Safety</div>
+        </div>
+    </div>
+
+    <!-- Properties Section -->
+    <section id="properties" class="py-24 px-4 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+            <div>
+                <h6 class="text-[#C5A059] font-bold uppercase tracking-widest text-sm mb-2">Our Portfolio</h6>
+                <h2 class="text-4xl md:text-5xl">Featured Listings</h2>
+            </div>
+            <p class="text-gray-500 max-w-md mt-4 md:mt-0 italic">Discover high-quality residential solutions across Old Airport Road, Umm Ghwailina and prime Doha districts.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- 2BHK -->
+            <div class="property-card bg-white rounded-sm overflow-hidden shadow-sm group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&q=80&w=800" class="property-img w-full h-full object-cover" alt="2BHK Flat">
+                    <div class="absolute top-4 left-4 bg-black/70 text-white text-[10px] px-2 py-1 uppercase tracking-tighter">Available Now</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl mb-2">Spacious 2BHK Flat</h3>
+                    <p class="text-gray-500 text-sm mb-4"><i class="fas fa-map-marker-alt text-[#C5A059] mr-2"></i>Umm Ghwailina, Doha</p>
+                    <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                        <span class="font-bold text-lg">QAR 5,000<span class="text-xs font-normal text-gray-400">/mo</span></span>
+                        <a href="#contact" class="text-xs font-bold uppercase border-b-2 border-[#C5A059] text-gray-800">Enquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3BHK -->
+            <div class="property-card bg-white rounded-sm overflow-hidden shadow-sm group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&q=80&w=800" class="property-img w-full h-full object-cover" alt="3BHK Flat">
+                    <div class="absolute top-4 left-4 bg-[#C5A059] text-white text-[10px] px-2 py-1 uppercase tracking-tighter">Premium</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl mb-2">Luxury 3BHK Flat</h3>
+                    <p class="text-gray-500 text-sm mb-4"><i class="fas fa-map-marker-alt text-[#C5A059] mr-2"></i>Old Airport Road</p>
+                    <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                        <span class="font-bold text-lg">QAR 7,500<span class="text-xs font-normal text-gray-400">/mo</span></span>
+                        <a href="#contact" class="text-xs font-bold uppercase border-b-2 border-[#C5A059] text-gray-800">Enquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Villa -->
+            <div class="property-card bg-white rounded-sm overflow-hidden shadow-sm group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&q=80&w=800" class="property-img w-full h-full object-cover" alt="Villa">
+                    <div class="absolute top-4 left-4 bg-black/70 text-white text-[10px] px-2 py-1 uppercase tracking-tighter">Private Garden</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl mb-2">Executive Villa</h3>
+                    <p class="text-gray-500 text-sm mb-4"><i class="fas fa-map-marker-alt text-[#C5A059] mr-2"></i>Doha Prime</p>
+                    <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                        <span class="font-bold text-lg">QAR 15,000<span class="text-xs font-normal text-gray-400">/mo</span></span>
+                        <a href="#contact" class="text-xs font-bold uppercase border-b-2 border-[#C5A059] text-gray-800">Enquire</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bed Space -->
+            <div class="property-card bg-white rounded-sm overflow-hidden shadow-sm group">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=800" class="property-img w-full h-full object-cover" alt="Bed Space">
+                    <div class="absolute top-4 left-4 bg-blue-600 text-white text-[10px] px-2 py-1 uppercase tracking-tighter">Bachelors Only</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl mb-2">Bachelor Bed Space</h3>
+                    <p class="text-gray-500 text-sm mb-4"><i class="fas fa-map-marker-alt text-[#C5A059] mr-2"></i>Near Metro Station</p>
+                    <div class="flex justify-between items-center pt-4 border-t border-gray-100">
+                        <span class="font-bold text-lg">QAR 850<span class="text-xs font-normal text-gray-400">/mo</span></span>
+                        <a href="#contact" class="text-xs font-bold uppercase border-b-2 border-[#C5A059] text-gray-800">Enquire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form Section -->
+    <section id="contact" class="bg-[#1A1A1A] text-white py-24 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-5xl mb-8">Ready to move in?</h2>
+                <p class="text-gray-400 mb-10 text-lg leading-relaxed">Fill out the form and our property specialists will contact you within 24 hours to arrange a viewing or discuss availability.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-[#2D3436] flex items-center justify-center mr-4 text-[#C5A059]">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Our Office</h4>
+                            <p class="text-sm text-gray-400">Old Airport Road-Umm Ghwailina, Doha, Qatar</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-[#2D3436] flex items-center justify-center mr-4 text-[#C5A059]">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Email Us</h4>
+                            <p class="text-sm text-gray-400">smoothreal1@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 bg-[#2D3436] flex items-center justify-center mr-4 text-[#C5A059]">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Call Support</h4>
+                            <p class="text-sm text-gray-400">+974 4431 1979</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-10 rounded-sm text-gray-900 shadow-2xl">
+                <form id="enquiryForm" onsubmit="event.preventDefault(); document.getElementById('successMsg').classList.remove('hidden'); this.classList.add('hidden');">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Full Name</label>
+                            <input type="text" required class="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-[#C5A059] transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Phone Number</label>
+                            <input type="tel" required class="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-[#C5A059] transition">
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Interested In</label>
+                        <select class="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-[#C5A059] transition bg-transparent">
+                            <option>2BHK Flat</option>
+                            <option>3BHK Flat</option>
+                            <option>Luxury Villa</option>
+                            <option>Bachelor Bed Space</option>
+                            <option>Commercial Space</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-8">
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Preferred Location</label>
+                        <select class="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-[#C5A059] transition bg-transparent">
+                            <option>Umm Ghwailina</option>
+                            <option>Old Airport Road</option>
+                            <option>Al Mansoura</option>
+                            <option>Najma</option>
+                            <option>Other / No Preference</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-8">
+                        <label class="block text-xs font-bold uppercase text-gray-500 mb-2">Message (Optional)</label>
+                        <textarea rows="3" class="w-full border-b border-gray-300 py-2 focus:outline-none focus:border-[#C5A059] transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full gold-button text-white py-4 font-bold uppercase tracking-widest text-sm">Send Enquiry</button>
+                </form>
+
+                <div id="successMsg" class="hidden text-center py-20">
+                    <div class="text-6xl text-green-500 mb-6">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="text-2xl mb-2">Enquiry Sent!</h3>
+                    <p class="text-gray-500">Thank you for contacting Smooth Real Estate. Our team will get back to you shortly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center border-b border-gray-200 pb-8 mb-8">
+            <div class="mb-8 md:mb-0">
+                <span class="text-xl font-bold tracking-tighter text-gray-800">
+                    SMOOTH<span class="text-[#C5A059]">REALESTATE</span>
+                </span>
+                <p class="text-xs text-gray-500 mt-2">Professional Real Estate Services since 2005.</p>
+            </div>
+            <div class="flex space-x-6 text-xl text-gray-400">
+                <a href="#" class="hover:text-[#C5A059]"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-[#C5A059]"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-[#C5A059]"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto text-center md:text-left flex flex-col md:flex-row justify-between text-[10px] text-gray-400 uppercase tracking-widest font-bold">
+            <p>&copy; 2026 Smooth Real Estate & Contracting W.L.L. All Rights Reserved.</p>
+            <div class="space-x-4 mt-4 md:mt-0">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+Demo Website Presented to you by Navas4u technologies
